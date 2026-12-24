@@ -24,7 +24,8 @@ python3 -m venv /tmp/verify-venv
 2. If a check fails, find the cause in the script. Do not change a check to get a pass.
 3. If you changed a behavior that no check covers, add a check to `verify.py`.
    Make sure that the check fails without your change.
-4. Tell the user which commands you ran and the result of each check. Include failures.
+4. If a check also fails without your change, do not fix it in the same change. Report it as an existing failure.
+5. Tell the user which commands you ran and the result of each check. Include failures.
 
 ## Limits
 

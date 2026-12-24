@@ -4,7 +4,8 @@
 
 Microsoft retires Python visuals in May 2027. After that date, published reports do
 not show them, and new versions of Power BI Desktop do not include them. Before you
-add a function to a script, ask the user where the script will run after that date.
+add a new script or a new type of output, ask the user where it will run after that
+date. A correction to an existing script does not need this question.
 
 ## Power BI limits
 
